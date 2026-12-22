@@ -1545,13 +1545,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-nextjs@npm:0.5.133":
-  version: 0.5.133
-  resolution: "@goldstack/template-nextjs@npm:0.5.133"
+"@goldstack/template-nextjs@npm:0.5.134":
+  version: 0.5.134
+  resolution: "@goldstack/template-nextjs@npm:0.5.134"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-static-website-aws": "npm:0.5.118"
+    "@goldstack/template-static-website-aws": "npm:0.5.119"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
@@ -1559,6 +1559,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
+    "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
     "@goldstack/utils-terraform": "npm:0.4.106"
@@ -1569,13 +1570,13 @@ __metadata:
   bin:
     template: ./bin/template
     template-nextjs: ./bin/template
-  checksum: 10/34a8f63b54c882d4e9d7a95ebb2859d673f68ee44048383c4abb49ac87ceaede941e921cc45e3c8fc94eced96ced0558eed7aa450c641c9b425833f506ed06ea
+  checksum: 10/f62fee826d48c241d6baccbb4683419775b618dd1d60909d0a5aa86c3c29f61da6b0458db4857a6202686ba7e0c7041e3c6fd102d94060af11c930e706af6019
   languageName: node
   linkType: hard
 
-"@goldstack/template-s3-cli@npm:0.6.126":
-  version: 0.6.126
-  resolution: "@goldstack/template-s3-cli@npm:0.6.126"
+"@goldstack/template-s3-cli@npm:0.6.127":
+  version: 0.6.127
+  resolution: "@goldstack/template-s3-cli@npm:0.6.127"
   dependencies:
     "@goldstack/template-s3": "npm:0.5.102"
     "@goldstack/utils-cli": "npm:0.3.41"
@@ -1583,7 +1584,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
-    "@goldstack/utils-s3-deployment": "npm:0.5.89"
+    "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
     "@goldstack/utils-terraform": "npm:0.4.106"
@@ -1593,7 +1594,7 @@ __metadata:
   bin:
     template: ./bin/template
     template-s3: ./bin/template
-  checksum: 10/d40f095f58bffbef557d04f4786073808168cb79d50a4ed346556542b7264aec90bcc59ac5f84fc8314801c18dbf29fbeb42d58ae4baa2db608d5793581cfb3f
+  checksum: 10/99f70804115f975bd69ee9393d48a2eeb81baf0cf9ca1ace1e604ad3b2f3b0008a9e75daafead361c9d2abf994411591ed3eb77ef316a6399006d622759604da
   languageName: node
   linkType: hard
 
@@ -1621,9 +1622,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-static-website-aws@npm:0.5.118":
-  version: 0.5.118
-  resolution: "@goldstack/template-static-website-aws@npm:0.5.118"
+"@goldstack/template-static-website-aws@npm:0.5.119":
+  version: 0.5.119
+  resolution: "@goldstack/template-static-website-aws@npm:0.5.119"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1633,7 +1634,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
-    "@goldstack/utils-s3-deployment": "npm:0.5.89"
+    "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
     "@goldstack/utils-terraform": "npm:0.4.106"
@@ -1643,7 +1644,7 @@ __metadata:
   bin:
     template: ./bin/template
     template-static-website-aws: ./bin/template
-  checksum: 10/5b432f745c613d82e2b96cdbe279b1e43382967a31a4b4bde0ddf5cda3d7633c2293ece6a74d47cf7b6a15f5e21fad5e238fde64062c83942e8b534c0f432144
+  checksum: 10/d8fb7b2c5df5c3911d2ac520ab0d79c07502b80199176bcd997f65e378d3295b7291d051c4d4548141d71a1173dc0e076fc8aa130221427a0f61b0aa68248926
   languageName: node
   linkType: hard
 
@@ -1761,16 +1762,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-s3-deployment@npm:0.5.89":
-  version: 0.5.89
-  resolution: "@goldstack/utils-s3-deployment@npm:0.5.89"
+"@goldstack/utils-s3-deployment@npm:0.5.90":
+  version: 0.5.90
+  resolution: "@goldstack/utils-s3-deployment@npm:0.5.90"
   dependencies:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.52"
-  checksum: 10/8635debe7bc01e82b9ac7a62123dd7998529b5d88e8b170ce26146c7820d7b54c1315663df1cb7fc4a641ffb1dcee4371af8e9a0d6ee32fe937ae5e832c40f96
+  checksum: 10/2221b45a9f0233ddce79a2194b441e4c1ed94607f76453a848c8f35bda7969e021a5c978378a7621c14915b6bc2dd065e08f097b9bf052fdab2730c2baa4f440
   languageName: node
   linkType: hard
 
@@ -4536,7 +4537,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-nextjs-1@workspace:packages/app-nextjs-1"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.133"
+    "@goldstack/template-nextjs": "npm:0.5.134"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -4569,7 +4570,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-nextjs-bootstrap-1@workspace:packages/app-nextjs-bootstrap-1"
   dependencies:
-    "@goldstack/template-nextjs": "npm:0.5.133"
+    "@goldstack/template-nextjs": "npm:0.5.134"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
@@ -11303,7 +11304,7 @@ __metadata:
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.126"
+    "@goldstack/template-s3-cli": "npm:0.6.127"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
     "@swc/core": "npm:^1.16.30"
@@ -11937,7 +11938,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "static-website-1@workspace:packages/static-website-1"
   dependencies:
-    "@goldstack/template-static-website-aws": "npm:0.5.118"
+    "@goldstack/template-static-website-aws": "npm:0.5.119"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
     "@types/gulp": "npm:^4.0.17"
