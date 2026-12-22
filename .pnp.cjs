@@ -2179,15 +2179,14 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-nextjs", [\
-      ["npm:0.5.134", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-nextjs-npm-0.5.134-1383cbe7d9-f62fee826d.zip/node_modules/@goldstack/template-nextjs/",\
+      ["npm:0.5.135", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-nextjs-npm-0.5.135-85c63d6b2f-15a71bd3c6.zip/node_modules/@goldstack/template-nextjs/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-nextjs", "npm:0.5.134"],\
+          ["@goldstack/template-nextjs", "npm:0.5.135"],\
           ["@goldstack/template-static-website-aws", "npm:0.5.119"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
-          ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-config", "npm:0.4.54"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
@@ -5535,7 +5534,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/app-nextjs-1", {\
         "packageLocation": "./packages/app-nextjs-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-nextjs", "npm:0.5.134"],\
+          ["@goldstack/template-nextjs", "npm:0.5.135"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@swc/core", "virtual:38a9c01be80b39b4f17c4ca4e0cc23c6d17bcea1d0e87fba4115b5876b50bb143d206b25630fa6f029b11ca692335872ef631ddf38e13ea9cefbd55a7fdf7bc1#npm:1.16.30"],\
           ["@swc/jest", "virtual:38a9c01be80b39b4f17c4ca4e0cc23c6d17bcea1d0e87fba4115b5876b50bb143d206b25630fa6f029b11ca692335872ef631ddf38e13ea9cefbd55a7fdf7bc1#npm:0.2.39"],\
@@ -5570,7 +5569,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/app-nextjs-bootstrap-1", {\
         "packageLocation": "./packages/app-nextjs-bootstrap-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-nextjs", "npm:0.5.134"],\
+          ["@goldstack/template-nextjs", "npm:0.5.135"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@swc/core", "virtual:38a9c01be80b39b4f17c4ca4e0cc23c6d17bcea1d0e87fba4115b5876b50bb143d206b25630fa6f029b11ca692335872ef631ddf38e13ea9cefbd55a7fdf7bc1#npm:1.16.30"],\
           ["@swc/jest", "virtual:38a9c01be80b39b4f17c4ca4e0cc23c6d17bcea1d0e87fba4115b5876b50bb143d206b25630fa6f029b11ca692335872ef631ddf38e13ea9cefbd55a7fdf7bc1#npm:0.2.39"],\
